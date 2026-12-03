@@ -8,7 +8,7 @@ services:
       - "6379:6379"
 
   bookmark_service:
-    image: bookmark_service:dev
+    image: captaingeo03/bookmark-service:latest
     container_name: bookmark_service
     ports:
       - "8080:8080"
@@ -22,6 +22,8 @@ services:
   nginx:
     image: nginx:alpine
     container_name: nginx
+    depends_on:
+      - bookmark_service
     ports:
       - "80:80"
     volumes:
