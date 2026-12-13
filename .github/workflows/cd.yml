@@ -22,6 +22,6 @@ jobs:
             git pull origin main
             docker rm -f bookmark_service
             docker-compose pull bookmark_service
-            docker-compose up -d bookmark_servce
+            docker-compose up -d bookmark_service
             docker system prune -f
           
