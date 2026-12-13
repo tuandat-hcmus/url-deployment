@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# ssh key
+ssh
+id_rsa
+id_ed25519
