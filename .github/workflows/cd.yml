@@ -3,7 +3,7 @@ on:
   push:
     branches:
       - main
-      - cd-pipeline
+      - test-cd
 
 jobs:
   cd-pipeline: 
